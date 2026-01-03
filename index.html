@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra & Tide | Pottery Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --clay-base: #F4F1EE;
+            --terracotta: #B9745B;
+            --cobalt: #1A36A8;
+            --charcoal: #2D2926;
+        }
+        body { background-color: var(--clay-base); color: var(--charcoal); font-family: 'Instrument Sans', sans-serif; margin: 0; }
+        .serif { font-family: 'Playfair Display', serif; }
+        
+        /* The background tile using your path */
+        .tile-bg {
+            background-image: url('public/images/tilebg.jpg');
+            background-repeat: repeat;
+            background-size: 400px;
+            position: relative;
+        }
+        .tile-bg::before {
+            content: ''; position: absolute; inset: 0; background: rgba(244, 241, 238, 0.85);
+        }
+
+        .plate-img {
+            width: 100%;
+            max-width: 400px;
+            filter: drop-shadow(0 20px 30px rgba(0,0,0,0.1));
+        }
+    </style>
+</head>
+<body>
+    <nav class="p-8 flex justify-between items-center">
+        <div class="serif text-xl font-bold tracking-tighter">TERRA & TIDE</div>
+        <button class="bg-[#1A36A8] text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest">Book Class</button>
+    </nav>
+
+    <main class="px-6 py-20 max-w-7xl mx-auto text-center">
+        <div class="mb-12 flex justify-center">
+            <!-- Using your plate image path -->
+            <img src="public/images/plate1.png" alt="Handmade Plate" class="plate-img">
+        </div>
+        <h1 class="text-6xl md:text-8xl serif italic mb-8">Quiet the noise.</h1>
+        <p class="text-xl opacity-60 max-w-2xl mx-auto mb-12">A boutique sanctuary for pottery, ceramic art, and guided therapy.</p>
+    </main>
+
+    <section class="tile-bg py-32 px-6">
+        <div class="relative z-10 max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl serif mb-12">Our Workshops</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
+                <div class="bg-white p-8 rounded-3xl">
+                    <h3 class="serif text-2xl mb-2">Pottery Wheel</h3>
+                    <p class="opacity-50 text-sm">₹2,500 - Guided by experts.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl">
+                    <h3 class="serif text-2xl mb-2">Moon Lamps</h3>
+                    <p class="opacity-50 text-sm">₹1,800 - Texture and paint.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
